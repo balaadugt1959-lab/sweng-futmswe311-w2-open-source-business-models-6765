@@ -1,60 +1,22 @@
-# Lab 2: Open-Source Business Models & Community Governance
+# futminna-campus-transit-oss
 
-**Course:** FUTM SWE311 · Open Source Software  
-**Due:** Sunday 27 December 2026  
-**Marks:** 100
+An open-source campus shuttle tracking API and mobile client built for university transit ecosystems.
 
 ## Overview
+This repository provides the core telemetry ingestion API, route/ETA endpoints, and mobile client blueprint, along with open-source governance documentation and a sustainable business model tailored to Nigerian universities.
 
-#### Core Concepts
+## Repository Structure
+- `CONTRIBUTING.md` — Branch naming, Conventional Commits, and PR criteria
+- `CODE_OF_CONDUCT.md` — Community standards adapted from Contributor Covenant v2.1
+- `SECURITY.md` — Vulnerability reporting guidelines
+- `BUSINESS_MODEL.md` — Monetization evaluation (Open-Core vs. Managed SaaS) for the Nigerian university market
+- `.github/ISSUE_TEMPLATE/` — Structured YAML issue templates (`bug_report.yml`, `feature_request.yml`)
+- `LICENSE` — MIT License
 
-Sustainable open-source ecosystems balance public collaboration with viable economic strategies and clear community standards:
+## Getting Started
+1. Clone this repository.
+2. Review `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md` before submitting pull requests.
+3. Open an issue using the templates under `.github/ISSUE_TEMPLATE/`.
 
-- Open-Core Model: Core platform functionality is released as open-source, while enterprise capabilities (SSO, audit logs, high-availability clustering) are licensed commercially.
-- Dual Licensing: Software is distributed under a strong copyleft license (e.g., AGPLv3) for open communities, alongside a commercial license for enterprises unwilling to open their derivative code.
-- SaaS / Managed Hosting & Support: Monetizing cloud infrastructure, SLA-backed enterprise support, training, and custom integrations around free software (e.g., Red Hat, Supabase).
-- Governance Standardization: Healthy OSS projects define contributor expectations explicitly through README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, and SECURITY.md.
-
-#### Lab Exercise 2.1: Designing an OSS Project Governance & Business Blueprint
-
-Objective: Structure a community-ready repository and formulate a sustainable monetization model tailored to the Nigerian software market.
-
-1. Repository Initialization: Create a public Git repository named futminna-campus-transit-oss (an open-source campus shuttle tracking API and mobile client).
-2. Governance Documentation: Draft and commit CONTRIBUTING.md (specifying branch naming, Conventional Commits, and PR criteria), CODE_OF_CONDUCT.md (adapted from Contributor Covenant v2.1), and YAML issue templates (.github/ISSUE_TEMPLATE/bug_report.yml and feature_request.yml).
-3. Economic & Sustainability Plan: Author BUSINESS_MODEL.md evaluating two monetization strategies (e.g., Open-Core vs. Managed SaaS) for deploying the transit platform across Nigerian universities, addressing IP protection and community trust.
-
-> **Lab Deliverable 2.1: Submit the public Git repository URL containing all governance files, structured YAML issue templates, and the completed BUSINESS_MODEL.md.**
-
-## Exercises
-
-### Exercise 2: Lab tasks (100 marks)
-
-#### Core Concepts
-
-Sustainable open-source ecosystems balance public collaboration with viable economic strategies and clear community standards:
-
-- Open-Core Model: Core platform functionality is released as open-source, while enterprise capabilities (SSO, audit logs, high-availability clustering) are licensed commercially.
-- Dual Licensing: Software is distributed under a strong copyleft license (e.g., AGPLv3) for open communities, alongside a commercial license for enterprises unwilling to open their derivative code.
-- SaaS / Managed Hosting & Support: Monetizing cloud infrastructure, SLA-backed enterprise support, training, and custom integrations around free software (e.g., Red Hat, Supabase).
-- Governance Standardization: Healthy OSS projects define contributor expectations explicitly through README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, and SECURITY.md.
-
-#### Lab Exercise 2.1: Designing an OSS Project Governance & Business Blueprint
-
-Objective: Structure a community-ready repository and formulate a sustainable monetization model tailored to the Nigerian software market.
-
-1. Repository Initialization: Create a public Git repository named futminna-campus-transit-oss (an open-source campus shuttle tracking API and mobile client).
-2. Governance Documentation: Draft and commit CONTRIBUTING.md (specifying branch naming, Conventional Commits, and PR criteria), CODE_OF_CONDUCT.md (adapted from Contributor Covenant v2.1), and YAML issue templates (.github/ISSUE_TEMPLATE/bug_report.yml and feature_request.yml).
-3. Economic & Sustainability Plan: Author BUSINESS_MODEL.md evaluating two monetization strategies (e.g., Open-Core vs. Managed SaaS) for deploying the transit platform across Nigerian universities, addressing IP protection and community trust.
-
-> **Lab Deliverable 2.1: Submit the public Git repository URL containing all governance files, structured YAML issue templates, and the completed BUSINESS_MODEL.md.**
-
-## How to submit
-
-1. Put each exercise in its own folder or package (for example `exercise_1_1/`).
-2. Commit and push your work to the `main` branch. The build check runs on every push.
-3. Add any written answers (reflections, explanations) to `ANSWERS.md` in this repository.
-4. Open the lab in SWENG LAB and click **Submit for marking**. Your code is marked against these exercises.
-
----
-
-*SWENG LAB · Software Engineering Laboratory*
+## License
+Distributed under the MIT License. See `LICENSE` for more information.
